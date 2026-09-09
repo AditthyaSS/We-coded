@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="public/Forkling_logo.png" alt="Forky the axolotl" width="120" />
-  <br />
   <img src="public/fl.png" alt="Forkling" width="370" />
 </div>
 
