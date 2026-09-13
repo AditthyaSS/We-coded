@@ -11,7 +11,7 @@ Forkling is a deep-dive tool for open-source repos — health scores, contributo
 
 ---
 
-## 🧡 What Forky can show you
+##  What Forky can show you
 
 - **Repo Explorer** — search any GitHub org or `owner/repo` and get the full picture: health score, contributor bus-factor, a code-ownership network graph, commit/issue analytics, pull request overview, and a "good first issue" triage panel. Forky's favorite part — this is where you find out if a repo is actually worth your time.
 - **Compare** — line up to 3 repos side-by-side (stars, forks, license, health, activity)
